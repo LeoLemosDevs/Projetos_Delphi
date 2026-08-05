@@ -1,0 +1,41 @@
+# ── Delphi / RAD Studio ────────────────────────────────────────────────────
+# Arquivos compilados
+*.dcu
+*.dcp
+*.dcpil
+*.dcu
+*.bpl
+*.bpi
+*.lib
+*.map
+
+# Executáveis compilados
+*.exe
+*.dll
+
+# Saída do compilador (Win32 / Win64)
+Win32/
+Win64/
+__history/
+__recovery/
+
+# Arquivos de sessão e preferências locais do IDE
+*.local
+*.stat
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.dof
+
+# Pasta de backups automáticos do Delphi
+Backup/
+
+# ── Sistema ────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ── Editor ─────────────────────────────────────────────────────────────────
+.vscode/
+*.swp
